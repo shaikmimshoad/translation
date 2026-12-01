@@ -1,0 +1,22 @@
+PPTBuddy - first implementation of expandable-height layout
+
+What changed
+- The translated page keeps its original width.
+- The page media box is extended downward when translated text is estimated to need more vertical space.
+- Original page coordinates are retained; the change does not create a separate continuation page.
+- The final text-layout candidate can use the additional page height.
+- Added the missing math import required by the height estimator.
+
+Validation performed
+- Python syntax compilation passed.
+- Confirmed the installed PyMuPDF supports Page.set_mediabox and that increasing the media-box height works on a test page.
+
+Important limitations in this first build
+- The extension-height estimate is heuristic and needs testing with a range of real PDFs.
+- Table-cell translation/reconstruction is NOT implemented in this build. Existing behavior still preserves detected table regions rather than translating their text cells.
+- This is not yet a full implementation of every agreed feature. Formula protection remains as in the supplied regression-fixed source.
+- A full offline model translation run was not performed.
+
+Next engineering stage
+- Implement cell-level table extraction and translation while preserving formulas, numeric values, row/column geometry, and grid lines.
+- Improve overflow detection using actual insert_htmlbox fit measurements, then validate with the supplied Logic Gates PDF and English test PDFs.

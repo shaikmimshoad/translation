@@ -1,0 +1,64 @@
+# english,bangla   (empty bangla = keep the English term as is)
+# Add your own terms below. Longer phrases win over shorter ones.
+Introduction,ভূমিকা
+Summary,সারসংক্ষেপ
+Conclusion,উপসংহার
+Agenda,আলোচ্যসূচি
+Objectives,উদ্দেশ্য
+Example,উদাহরণ
+Definition,সংজ্ঞা
+Chapter,অধ্যায়
+Lecture,লেকচার
+Questions,প্রশ্ন
+Thank you,ধন্যবাদ
+References,তথ্যসূত্র
+Advantages,সুবিধা
+Disadvantages,অসুবিধা
+Applications,প্রয়োগ
+Features,বৈশিষ্ট্য
+Computer,কম্পিউটার
+Software,সফটওয়্যার
+Hardware,হার্ডওয়্যার
+Algorithm,অ্যালগরিদম
+Database,ডেটাবেস
+Operating system,অপারেটিং সিস্টেম
+Network,নেটওয়ার্ক
+Internet,ইন্টারনেট
+Memory,মেমরি
+Processor,প্রসেসর
+Data structure,ডেটা স্ট্রাকচার
+Array,অ্যারে
+Stack,স্ট্যাক
+Queue,কিউ
+Linked list,লিংকড লিস্ট
+Binary tree,বাইনারি ট্রি
+Function,ফাংশন
+Variable,ভেরিয়েবল
+Loop,লুপ
+Compiler,কম্পাইলার
+Interpreter,ইন্টারপ্রেটার
+Server,সার্ভার
+Client,ক্লায়েন্ট
+Protocol,প্রটোকল
+Bandwidth,ব্যান্ডউইথ
+Encryption,এনক্রিপশন
+Cloud computing,ক্লাউড কম্পিউটিং
+Machine learning,মেশিন লার্নিং
+Artificial intelligence,কৃত্রিম বুদ্ধিমত্তা
+Python,
+Java,
+JavaScript,
+C++,
+SQL,
+HTML,
+CSS,
+API,
+CPU,
+GPU,
+RAM,
+ROM,
+TCP/IP,
+HTTP,
+Linux,
+Windows,
+PowerPoint,

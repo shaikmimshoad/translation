@@ -1,0 +1,9 @@
+pymupdf>=1.24.3
+numpy
+opencv-python-headless
+ctranslate2
+transformers
+sentencepiece
+huggingface_hub
+rapidocr-onnxruntime
+PySide6
